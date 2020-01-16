@@ -1,4 +1,4 @@
-****After extracting the sound files from fmod_banks with deca ****
+**After extracting the sound files from fmod_banks with deca**
 
 **Download this :**
 **[quickbms](https://www.mediafire.com/file/2uqggx7fd4asj9i/quickbms.rar/file)**
