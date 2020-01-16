@@ -13,6 +13,6 @@
 **after extract use this:**
 **[fmod_extractors](https://www.mediafire.com/file/x88gch0v2t07ovf/fmod_extractors.rar/file)**
 
-**Drag the resulted file "0000000.fsb" over this fsb_aud_extr.exe**
+**Drag the resulted file "0000000.fsb" over fsb_aud_extr.exe**
 
 **Will result .wav files**
