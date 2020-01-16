@@ -1,12 +1,16 @@
-## Gibbed's Just Cause 3 archive exporter
-https://github.com/gibbed/Gibbed.JustCause3
+## [Gibbed](https://github.com/gibbed/) 's Just Cause 3 archive exporter
+Gibbed has many tools, for example...
+*https://github.com/gibbed/Gibbed.JustCause3
 
-## Timothée Feuillet's fork of Rick Gibbed's tools
-https://github.com/tim42/gibbed-justcause3-tools-fork
+## [Timothée Feuillet](https://github.com/tim42/)'s fork of Rick Gibbed's tools
+* https://github.com/tim42/gibbed-justcause3-tools-fork
 
-## Lukas Cone (PredatorCZ) Apex Tools
-This has information about how stranger AmfBuffer formats are "compressed" https://github.com/PredatorCZ/ApexLib
+## [PredatorCZ](https://github.com/PredatorCZ) Apex Tools
+PredatorCZ has many tools, for example...
+* https://github.com/PredatorCZ/ApexLib
+* https://github.com/PredatorCZ/ApexMax
 
 ## CFX Decompiler
-I don't have to worry about the CFX files because of this! https://github.com/jindrapetrik/jpexs-decompiler
+* https://github.com/jindrapetrik/jpexs-decompiler
+
 
