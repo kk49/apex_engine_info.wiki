@@ -1,1 +1,1 @@
-<a href="http://www.imagebam.com/image/b69ea31331144835" target="_blank"><img src="https://thumbs2.imagebam.com/f6/92/1c/b69ea31331144835.jpg" alt="imagebam.com"></a> 
+![](https://github.com/kk49/apex_engine_info/blob/master/Equipment-Stack-Size-Hex-Value-List.png)
