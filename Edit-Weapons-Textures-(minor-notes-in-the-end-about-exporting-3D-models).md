@@ -41,7 +41,7 @@ Open "revolver_454_01_dif.ddsc.dds" file in Photoshop.
 
 ![](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Edit%20Weapons%20Textures/EditWeaponsTex_6.jpg)
 
-Copy "revolver_454_01_plus_rail_UV.png" UV texture from [that archive](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Edit%20Weapons%20Textures/COTW%20weapons%20scopes%20sights%20UVs%20OBJs.zip) folder and modify the texture
+Copy "revolver_454_01_plus_rail_UV.png" UV texture from [that archive](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Additional%20Files/COTW%20weapons%20scopes%20sights%20UVs%20OBJs.zip) folder and modify the texture
 
 ![](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Edit%20Weapons%20Textures/EditWeaponsTex_7.jpg)
 
@@ -77,6 +77,6 @@ Run the game and check the result.
 ------------------------------------------
 
 Additional Notes
-- In "COTW weapons scopes sights UVs OBJs" you will find also OBJ files with the same names as UV's. You can use those OBJ's as previews of original models (in case of Win10, it should already have "3D viewer" that understand this files), or if you familiar with Substance Designer and wish to paint right on the model instead of Photoshop/GIMP or for any other such purpose.
+- In "COTW weapons scopes sights UVs OBJs" you will find also OBJ files with the same names as UV's. You can use those OBJ's as previews of original models (in case of Win10, it should already have "3D viewer" that understand this files), or if you familiar with Substance Painter and wish to paint right on the model instead of Photoshop/GIMP or for any other such purpose.
 ![](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Edit%20Weapons%20Textures/EditWeaponsTex_14.jpg)
 - You can Export models from the game (look at *.modelc and *.meshc files) and seems like you can import it in Blender without any additional plugins or in 3ds Max after installing [PredatorCZ's ApexMax plugin](https://github.com/PredatorCZ/ApexMax)
