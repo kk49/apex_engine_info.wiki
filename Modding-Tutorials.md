@@ -2,3 +2,4 @@
 * [[How to change Equipment Stack Size in Generation-Zero]]
 * [[How to extract the sound  files Generation Zero]]
 * [[Export, edit and Import textures on example of COTW (for Generation Zero there is all the same pipeline)]]
+* [[Edit Weapons Textures (minor notes in the end about exporting 3D models)]]
