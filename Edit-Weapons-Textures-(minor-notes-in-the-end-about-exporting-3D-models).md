@@ -49,7 +49,7 @@ Once you are done, save it and replace original DDS file and make sure that in "
 
 ![](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Edit%20Weapons%20Textures/EditWeaponsTex_8.jpg)
 
-Once it's asked you options for saving that file as DDS, in general, if image doesn't have Alpha channel, you should choose "Texture Type - Color" and "Compression - BC1...". If image have Alpha channel, than "Texture Type - Color + Alpha" and "Compression - BC3...". But depend on exact files, it might also need other compression types. So in case of map texture, it will be just "Color" and "BC1".
+Once it's asked you options for saving that file as DDS, in general, if image doesn't have Alpha channel, you should choose "Texture Type - Color" and "Compression - BC1...". If image have Alpha channel, than "Texture Type - Color + Alpha" and "Compression - BC3...". But depend on exact files, it might also need other compression types. So in case of weapons textures, it will be just "Color" and "BC1".
 
 ![](https://github.com/kk49/apex_engine_info/blob/master/tutorials/COTW/Edit%20Weapons%20Textures/EditWeaponsTex_9.jpg)
 
