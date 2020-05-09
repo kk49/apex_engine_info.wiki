@@ -24,7 +24,7 @@
 
 **8.Now delete loot_container_ammobox_handgun_starterpack.xml and hit Build Modded Files button from deca.**
 
-**9.Go to work\gz\build\editor\entities\loot\loot_containers and copy loot_container_ammobox_handgun_starterpack.ee an add it, for exemple to dropzone\editor\entities\equipment , and rename it for exemple boombox_01_thrown.**
+**9.After deca finish the build go to work\gz\build\editor\entities\loot\loot_containers and copy loot_container_ammobox_handgun_starterpack.ee an add it, for exemple to dropzone\editor\entities\equipment , and rename it for exemple boombox_01_thrown.ee**
 
 **Everytime you drop Boombox , a box will apear full with items that you added in loot_container_ammobox_handgun_starterpack.xml**
 **You can use other than boombox_01_thrown : lure_radio_thrown ,ammo_station_01_thrown and field_radio_01_thrown**
