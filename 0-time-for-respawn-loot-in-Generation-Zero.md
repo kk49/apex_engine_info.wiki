@@ -20,4 +20,4 @@
 
 **8.After deca finish the build, click on folder near Build Modded Files and copy the editor file to dropzone file.**
 
-**This is how i made the [Spawn Loot modd](https://www.nexusmods.com/generationzero/mods/37/?tab=description) editing all loot files , but you can chosse what loot you want to edit.**
+**This is how i made the [Loot Will Respawnig modd](https://www.nexusmods.com/generationzero/mods/24/?tab=description) editing all loot files , but you can chosse what loot you want to edit.**
