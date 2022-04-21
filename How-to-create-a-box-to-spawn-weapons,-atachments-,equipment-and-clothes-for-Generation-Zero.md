@@ -14,7 +14,7 @@
 
 ![](https://github.com/kk49/apex_engine_info/blob/master/Spawn%20Box.png)
 
-**Names of items are listed in Editor**
+**Names of items are listed in equipment.bin  from settings\hp_settings**
 
 **6.After you finish editing , save it ,open Ashen-Mod-Tools-for-JC4 and drag the loot_container_ammobox_handgun_starterpack.xml over PropertyContainer.exe to repack.**
 
