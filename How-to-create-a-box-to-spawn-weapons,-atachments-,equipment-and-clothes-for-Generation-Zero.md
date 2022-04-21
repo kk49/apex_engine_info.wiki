@@ -6,7 +6,7 @@
 
 **3.Download the .xml file that i make it to be easy to add up to 40 items.**
 
-[Dowload the xml file](https://github.com/kk49/apex_engine_info/blob/master/loot_container_ammobox_handgun_starterpack.rar)
+[Dowload the xml file.](https://github.com/kk49/apex_engine_info/blob/master/Script%20to%20Spawn%20250%20Items%20.zip)
 
 **4.Extract the .xml file in work\gz\mod\editor\entities\loot\loot_containers and delete the loot_container_ammobox_handgun_starterpack.epe**
 
