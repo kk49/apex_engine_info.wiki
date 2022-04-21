@@ -4,7 +4,7 @@
 
 ![](https://github.com/kk49/apex_engine_info/blob/master/PREP%20MODD.png)
 
-**3.Download the .xml file that i make it to be easy to add up to 40 items.**
+**3.Download the .xml file that i make it to be easy to add up to 250 items.**
 
 [Dowload the xml file.](https://github.com/kk49/apex_engine_info/blob/master/Script%20to%20Spawn%20250%20Items%20.zip)
 
